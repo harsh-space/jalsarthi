@@ -1,4 +1,4 @@
-# Jal Sarthi
+# Jal Sarthi ![College Project](https://img.shields.io/badge/type-College%20Project-purple)
 ## An IoT-Based Smart Water Quality Monitoring System with Fault-Tolerant Offline Buffering and Multi-Node Fleet Management Using ESP32 and Firebase
 
 > Lab testing tells you what your water was like three days ago. Jal Sarthi tells you what it's like right now — and keeps telling you even when the Wi-Fi doesn't.
